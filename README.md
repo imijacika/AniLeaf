@@ -8,6 +8,7 @@
 **A native Android client for AniList built with Jetpack Compose, custom AGSL fluid-glass surfaces, and offline-first library tracking.**
 
 [![Download Latest APK](https://img.shields.io/badge/Download-Latest%20APK%20(GitHub%20Releases)-3DB4F2?style=for-the-badge&logo=android&logoColor=white)](https://github.com/imijacika/AniLeaf/releases/latest)
+[![Get it on Obtainium](https://img.shields.io/badge/Track%20with-Obtainium-8E44AD?style=for-the-badge&logo=android&logoColor=white)](https://apps.obtainium.imranr.dev/redirect?r=obtainium://add/https://github.com/imijacika/AniLeaf)
 
 **Requires Android 9.0 (API 28) or higher** · **AniList account required for library sync, social features, and notifications**
 
